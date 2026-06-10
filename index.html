@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Sayang ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BACKGROUND BINTANG -->
+    <div class="stars"></div>
+
+    <!-- ========================= -->
+    <!-- HALAMAN PASSWORD PERTAMA -->
+    <!-- ========================= -->
+
+    <section id="password-page" class="page active">
+
+        <div class="card">
+
+            <h1>🔐</h1>
+
+            <h2>Sebelum Masuk...</h2>
+
+            <p class="hint">
+                Ada kode rahasia yang harus kamu pecahkan dulu 😝
+            </p>
+
+            <div class="petunjuk">
+
+                <p>📌 Kodenya terdiri dari 3 angka</p>
+
+                <p>📌 Gunakan tanggal lahirmu</p>
+
+                <p>📌 Aku cuma pakai tanggal dan bulan</p>
+
+                <p>📌 Gabungkan menjadi satu angka</p>
+
+                <p>📌 Kurangi dengan umurmu saat pertama kali bertemu aku</p>
+
+                <p>📌 Hasilnya adalah kode masuk</p>
+
+            </div>
+
+            <input
+                type="password"
+                id="password1"
+                placeholder="Masukkan kode..."
+            >
+
+            <button onclick="checkPassword1()">
+                Masuk ❤️
+            </button>
+
+            <p id="password-error"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- PUZZLE LOVE -->
+    <!-- ========================= -->
+
+    <section id="puzzle-page" class="page">
+
+        <div class="card">
+
+            <h2>❤️ Puzzle Kecil Untukmu ❤️</h2>
+
+            <p>
+                Tanpa bantuan, coba utak-atik sendiri yaa
+            </p>
+
+            <div id="puzzle-board">
+
+                <div class="box" data-index="0">❤️</div>
+                <div class="box" data-index="1">🤍</div>
+                <div class="box" data-index="2">🤍</div>
+
+                <div class="box" data-index="3">🤍</div>
+                <div class="box" data-index="4">🤍</div>
+                <div class="box" data-index="5">❤️</div>
+
+                <div class="box" data-index="6">❤️</div>
+                <div class="box" data-index="7">🤍</div>
+                <div class="box" data-index="8">🤍</div>
+
+            </div>
+
+            <p id="puzzle-message"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- HAPPY BIRTHDAY -->
+    <!-- ========================= -->
+
+    <section id="birthday-page" class="page">
+
+        <div class="birthday-container">
+
+            <div class="polaroid">
+
+                <!-- FOTO PEMBUKA -->
+
+                <img
+                    src="images/imagespembuka.jpeg"
+                    alt="Foto Sayang"
+                >
+
+                <div class="polaroid-text">
+                    Happy Birthday
+                    <br>
+                    Sayangku ❤️
+                </div>
+
+            </div>
+
+            <div class="birthday-message">
+
+                <h1>🎉 Selamat Ulang Tahun 🎉</h1>
+
+                <p>
+                    10 06 2001 - 10 06 2026
+                </p>
+
+            </div>
+
+            <!-- AUDIO JAMRUD -->
+
+            <audio id="jamrud-audio">
+    <source src="audio/jamrud.mp3" type="audio/mpeg">
+</audio>
+
+            <button
+                id="next-btn"
+                onclick="goToLoveLetter()"
+            >
+                ✨ Ayo Klik,
+                Masih Banyak yang Harus Kamu Jelajahi
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SURAT CINTA -->
+    <!-- ========================= -->
+
+    <section id="love-letter-page" class="page">
+
+        <div class="card">
+
+            <h2>💌 Untukmu</h2>
+
+            <div class="scroll-text">
+
+                <!-- Selamat Ulang Tahun, kini umurmu genap seperempat abad. Bagaimana perasaanmu saat ini? Pasti sangat campur aduk. Aku tahu, tentu selama 25 tahun ini perjalananmu tentu tidak mudah. Bahkan, sampai saat ini kamu merasa begitu, bukan? Setelah ini jangan pernah berpikir seperti itu lagi, ya. 25 bukan sekadar angka, itu adalah simbol kekuatanmu selama ini dalam menjalani kehidupanmu. Aku harap, setelah ini bukan kesengsaraan yang kamu pikirkan terus menerus, melainkan bukti nyata untuk bangkit yang menyatakan bahwa kamu memulai perjalanan barumu dengan versi yang lebih baik. Sekali lagi, selamat Ulang Tahun. -->
+
+                Selamat Ulang Tahun, kini umurmu genap seperempat abad. Bagaimana perasaanmu saat ini? Pasti sangat campur aduk. Aku tahu, tentu selama 25 tahun ini perjalananmu tentu tidak mudah. Bahkan, sampai saat ini kamu merasa begitu, bukan? Setelah ini jangan pernah berpikir seperti itu lagi, ya. 25 bukan sekadar angka, itu adalah simbol kekuatanmu selama ini dalam menjalani kehidupanmu. Aku harap, setelah ini bukan kesengsaraan yang kamu pikirkan terus menerus, melainkan bukti nyata untuk bangkit yang menyatakan bahwa kamu memulai perjalanan barumu dengan versi yang lebih baik. Sekali lagi, Selamat Ulang Tahun.
+
+
+            </div>
+
+            <button onclick="showMellowPopup()">
+                Lanjut ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+<!-- ================================= -->
+<!-- POPUP MELLOW -->
+<!-- ================================= -->
+
+<section id="mellow-page" class="page">
+
+    <div class="card">
+
+        <h2>🌙</h2>
+
+        <h2>
+            Untuk penjelajahan selanjutnya agak mellow
+        </h2>
+
+        <p>
+            Apa kamu siap?
+        </p>
+
+        <button onclick="readyMellow()">
+            Siap ❤️
+        </button>
+
+        <button onclick="notReady()">
+            Tidak Siap 😭
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- PASSWORD KEDUA -->
+<!-- ================================= -->
+
+<section id="password2-page" class="page">
+
+    <div class="card">
+
+        <h2>🔐</h2>
+
+        <p>
+            Pada tanggal ini, lahirlah seorang anak laki-laki
+            yang ternyata menjadi alasan banyak orang tersenyum
+            bahkan tanpa diajari sepenuhnya.
+        </p>
+
+        <input
+            type="password"
+            id="password2"
+            placeholder="Masukkan tanggal lahirmu..."
+        >
+
+        <button onclick="checkPassword2()">
+            Buka ❤️
+        </button>
+
+        <p id="password2-error"></p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- HALAMAN AYAH -->
+<!-- ================================= -->
+
+<section id="father-page" class="page">
+
+    <div class="card">
+
+        <img
+            src="images/ayah.jpg"
+            class="father-photo"
+            alt="Ayah"
+        >
+
+        <div class="scroll-text">
+
+            <p>
+                Jika aku bertemu dengan Papamu, aku hanya ingin memberitahunya,
+                bahwa anak laki-lakinya yang ia tinggalkan dulu,
+                bahkan hanya dengan kenangan singkat,
+                kini tumbuh menjadi laki-laki tangguh yang selama ini
+                menjaga Ibu dan Kakak perempuannya dengan sangat baik.
+            </p>
+
+            <br>
+
+            <p>
+                Jika aku bertemu dengan Papamu,
+                aku hanya ingin memberitahunya,
+                bahwa anak laki-lakinya kini sangat kuat,
+                ia menopang beban hidupnya pada kedua kakinya sendiri.
+                Walaupun dia kebingungan kepada siapa akan mengadu,
+                tapi dengan caranya,
+                dia bisa hingga saat ini.
+            </p>
+
+            <br>
+
+            <p>
+                Jika aku bertemu dengan Papamu,
+                aku hanya ingin memberitahunya,
+                lihatlah,
+                anak laki-lakimu yang dulu masih belia,
+                kini sudah gagah dalam menghadapi dunia
+                yang begitu kejam.
+            </p>
+
+            <br>
+
+            <p>
+                Jika aku bertemu dengan Papamu,
+                aku hanya ingin memberitahunya,
+                jika dia bisa mengatakan,
+                dia sangat ingin bertemu lagi denganmu.
+                Dia ingin menghabiskan waktunya bersamamu.
+                Dia ingin kau mengajarinya cara untuk hidup.
+                Dia ingin merasakan kasih sayang dari seorang Papanya.
+            </p>
+
+            <br>
+
+            <p>
+                Untukmu,
+                aku tahu,
+                rindumu sebesar itu untuk sosok pria hebat itu.
+
+                Gunakanlah hal itu untuk mendorongmu
+                menjadi laki-laki yang lebih kuat lagi,
+                lebih hebat dan lebih baik bahkan dari Papamu.
+
+                Aku yakin,
+                Papamu sangat bangga kepadamu
+                melihat anak laki-lakinya tumbuh dengan baik
+                hingga detik ini.
+            </p>
+
+        </div>
+
+        <button onclick="goToRelationshipPassword()">
+            Aku Siap Melanjutkan ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- PASSWORD HUBUNGAN -->
+<!-- ================================= -->
+
+<section id="relationship-password-page" class="page">
+
+    <div class="card">
+
+        <h2>❤️</h2>
+
+        <p>
+            Sekarang masukkan tanggal yang menurutmu juga spesial untuk hidupmu.
+        </p>
+
+        <input
+            type="password"
+            id="relationship-password"
+            placeholder="Masukkan tanggal..."
+        >
+
+        <button onclick="checkRelationshipPassword()">
+            Buka Cerita Kita ❤️
+        </button>
+
+        <p id="relationship-error"></p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- INTRO HUBUNGAN -->
+<!-- ================================= -->
+
+<section id="relationship-intro-page" class="page">
+
+    <div class="card">
+
+        <h2>❤️</h2>
+
+        <p>
+            Ternyata kamu memang menganggap hubungan ini penting untuk hidupmu.
+            Terima kasih.
+        </p>
+
+        <br>
+
+        <p>
+            Sekarang waktunya melihat cerita yang kuharap sedikit spesial untukmu.
+        </p>
+
+        <button onclick="openFirstMeetSection()">
+            Lanjut ❤️
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- AWAL KENAL -->
+<!-- ================================= -->
+
+<section id="first-meet-page" class="page">
+
+    <div class="card">
+
+        <h2>Awal Kenal ❤️</h2>
+
+        <!-- FOTO 1 -->
+<img src="images/kenal1.jpeg" class="gallery-photo">
+
+<div class="story-text">
+
+    Kita bertemu tanpa sengaja.
+    Saat itu aku melaksanakan PKL, dan kamu menjadi Mahasiswa sekaligus bekerja disana. Aku sangat ingat dimana kita sering sekali berinteraksi di Puskom. Tapi, saat itu tak ada rasa apa-apa, hanya natural. Tanpa dibuat-buat.
+
+</div>
+
+
+<!-- FOTO 2 -->
+<img src="images/kenal2.jpeg" class="gallery-photo">
+
+<div class="story-text">
+
+    Lalu, aku mulai tertarik padamu karena kepandaianmu dalam berinteraksi. Ya, aku sudah sering menceritakannya padamu, bukan, jika aku mulai melihatmu saat obrolan ringan kita berempat. Disitu, kamu yang paham apa maksud dari perkataanku. Dan itulah yang kucari, seseorang yang bisa mengertiku, bahkan disaat aku tidak bisa menyampaikannya secara jelas. Karena kelak dikemudian hari, yang kita butuhkan dalam hubungan adalah koneksi obrolan yang sejalan.
+
+</div>
+
+
+<!-- FOTO 3 -->
+<img src="images/kenal3.jpeg" class="gallery-photo">
+
+<div class="story-text">
+
+    Perkenalan kita sangat singkat, sampai aku berpikir, ‘dia hanya bermain, tak ada keseriusan yang perlu kubangun disini.’ Karena yang kutangkap, kamu begitu cepat menyatakan rasa, siapa perempuan yang akan percaya?
+
+</div>
+
+
+<!-- FOTO 4 -->
+<img src="images/kenal4.jpeg" class="gallery-photo">
+
+<div class="story-text">
+
+    Tapi ternyata, hubungan kita sudah berjalan sejauh ini. Bahkan setiap hari kamu meyakinkanku jika perasaanmu tidak menipuku. Bahkan perlakuanmu, menunjukkan keseriusanmu dalam mencintaiku.
+
+</div>
+
+
+<!-- FOTO 5 -->
+<img src="images/kenal5.jpeg" class="gallery-photo">
+
+<div class="story-text">
+
+    Seiring berjalannya waktu, banyak kesalahpahaman yang menghampiri. Maaf untuk segala egoku, maaf uutuk segala moodku yang cepat berubah. Terimakasih untuk sejuta sayangmu kepadaku, terimakasih untuk segala sabarmu terhadapku. Terimkasih atas beribu ucapan maafmu untukku. Dan terimakasih untuk segala capekmu dalam menghadapiku. Percayalah, aku begitu mencintaimu.
+
+</div>
+
+        <button onclick="openSyukurPage()">
+            Lanjut ❤️
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- HAL YANG DISYUKURI -->
+<!-- ================================= -->
+
+<section id="syukur-page" class="page">
+
+    <div class="card">
+
+        <h2>Hal yang Aku Syukuri ❤️</h2>
+
+        <!-- FOTO 1 -->
+<img src="images/fotoa.jpeg" class="gallery-photo">
+
+<div class="story-text">
+
+    Hal yang sangat kusuka adalah, saat kamu memperkenalkanku dengan teman-temanmu. Bahkan, aku berteman baik. Kamu sering mengajakku saat kamu main dengan teman-temanmu, kamu tidak melupakanku saat kamu punya jadwal dengan teman-temanmu. Aku sangat suka hal itu, karena dengan hal tersebut, menunjukkan bahwa kamu menganggapku ada.
+
+</div>
+
+
+<!-- FOTO 2 -->
+<img src="images/fotob.jpeg" class="gallery-photo">
+
+<div class="story-text">
+
+    Hal yang kusuka lainnya adalah, ketika kamu dengan senang hati memperkenalkanku dengan keluarga besarmu, dengan adik-adikmu. Kamu dengan senang hati mengajakku bermain bersama mereka, kamu dengan senang hati membantuku akrab dengan mereka.
+
+</div>
+
+<!-- FOTO 3 -->
+<img src="images/fotoc.jpeg" class="gallery-photo">
+
+<div class="story-text">
+
+    Satu lagi yang paling kusyukuri adalah, kamu memperkenalkanku dengan baik kepada keluarga intimu, Mama dan Kakakmu. Bahkan kamu tidak segan melibatkanku didalam acara kalian. Aku sangat menghargai itu. Aku lebih bersyukur lagi Mama dan Kakakmu menerimaku dengan sangat baik. Terimakasih, telah membuatku merasa istimewa dengan perlakuan manismu.
+
+</div>
+
+        <button onclick="openHopePage()">
+            Lanjut ❤️
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- HARAPAN MASA DEPAN -->
+<!-- ================================= -->
+
+<section id="hope-page" class="page">
+
+    <div class="card">
+
+        <h2>Harapan Masa Depan ❤️</h2>
+
+        <!-- FOTO 1 -->
+<img src="images/harap1.jpeg" class="gallery-photo">
+
+<div class="story-text">
+
+    Aku tahu, hubungan ini tidak akan mudah semakin berjalannya waktu. Tapi, aku hanya ingin berpesan, ayo berjuang bersama. Aku sudah yakin denganmu. Dengan segala kerikil yang berserakan, kita ciptakan alas untuk berjalan dengan aman. Percayalah, aku tidak akan pernah membiarkanmu sendirian dalam perjuangan ini, kita akan selalu berjalan beriringan. Bergantian menepis segala yang mengganggu.
+
+</div>
+
+
+<!-- FOTO 2 -->
+<img src="images/harap2.jpeg" class="gallery-photo">
+
+<div class="story-text">
+
+    Dalam perjalanan yang panjang ini, mari mewujudkan Wishlist berdua. Mendaki gunung-gunung yang megah—jangan melupakan Ranu Kumbolo yang memesona, menjelajahi tempat-tempat yang belum pernah kita datangi—aku bosan mendatangi tempat yang sama berulang kali, dan mengunjungi kota yang indah—aku ingin ke Bandung bersamamu.
+
+</div>
+
+        <button onclick="goToEnding()">
+            Menuju Akhir ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- PENUTUP -->
+<!-- ================================= -->
+
+<section id="ending-page" class="page">
+
+    <div class="card ending-card">
+
+        <h2>❤️</h2>
+
+        <h2>
+            Sebelum Semuanya Berakhir...
+        </h2>
+
+        <img
+            src="images/penutup.jpeg"
+            class="ending-photo"
+            alt="Penutup"
+        >
+
+        <div class="ending-text">
+
+            <p>
+                Terima kasih sudah bertahan sejauh ini.
+            </p>
+
+            <br>
+
+            <p>
+                Terima kasih karena selalu berusaha menjadi laki-laki yang kuat,
+                bahkan di hari-hari ketika tidak ada tempat untuk mengeluh.
+            </p>
+
+            <br>
+
+            <p>
+                Terima kasih karena sudah hadir dalam hidupku dan mengajarkanku
+                banyak hal tentang kesabaran, perjuangan, dan kasih sayang.
+            </p>
+
+            <br>
+
+            <p>
+                Aku tidak tahu bagaimana masa depan akan berjalan,
+                tetapi aku berharap semoga langkah kita selalu menuju arah yang sama.
+            </p>
+
+            <br>
+
+            <p>
+                Tumbuhlah menjadi laki-laki tangguh untuk menghadapi kehidupan yang menuntutmu banyak hal ini. 25 tidak terlambat, 25 adalah awal untuk segala cerita indah, awal untuk semua perjuangan-perjuangan. Jangan berpikir kamu sendirian, banyak orang dibelakangmu yang selalu mendukungmu.
+            </p>
+
+        </div>
+
+        <button onclick="showFinalMessage()">
+            ❤️ Klik Sekali Lagi
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- PESAN TERAKHIR -->
+<!-- ================================= -->
+
+<section id="final-message-page" class="page">
+
+    <div class="card">
+
+        <h1>🎂❤️</h1>
+
+        <h2>
+            Happy Birthday, Sayang.
+        </h2>
+
+        <br>
+
+        <p>
+            Semoga semua doa baik menemukan jalannya menuju hidupmu.
+        </p>
+
+        <br>
+
+        <p>
+            Semoga Papamu selalu menjagamu dari tempat terbaiknya.
+        </p>
+
+        <br>
+
+        <p>
+            Semoga Ibu dan Kakakmu selalu diberi kesehatan dan kebahagiaan.
+        </p>
+
+        <br>
+
+        <p>
+            Hidup lebih lama, aku ingin bersamamu hingga menua.
+        </p>
+
+        <br><br>
+
+        <h3>
+            I Love You
+        </h3>
+
+        <br>
+
+        <h2>
+                    ndut,
+        </h2>
+
+        <p>
+            pacarmu satu-satunya dan akan tetap menjadi satu-satunya ❤️
+        </p>
+
+    </div>
+
+</section>
+
+
+    <!-- BACKSOUND -->
+    <audio id="bg-music" loop>
+        <source
+            src="audio/sss.mp3"
+            type="audio/mpeg"
+        >
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

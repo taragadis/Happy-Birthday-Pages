@@ -1,0 +1,501 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background: linear-gradient(
+        180deg,
+        #050505 0%,
+        #081223 100%
+    );
+
+    color:white;
+
+    font-family:
+    "Segoe UI",
+    sans-serif;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+}
+
+
+/* ========================= */
+/* BINTANG */
+/* ========================= */
+
+.stars{
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    top:0;
+    left:0;
+
+    z-index:-1;
+
+    background-image:
+    radial-gradient(white 1px, transparent 1px);
+
+    background-size:
+    60px 60px;
+
+    opacity:0.25;
+}
+
+
+/* ========================= */
+/* PAGE */
+/* ========================= */
+
+.page{
+    display:none;
+
+    min-height:100vh;
+
+    padding:30px 20px;
+
+    justify-content:center;
+    align-items:center;
+}
+
+.page.active{
+    display:flex;
+}
+
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+
+.card{
+
+    width:100%;
+    max-width:450px;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(15px);
+
+    border:
+    1px solid rgba(255,255,255,0.1);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:
+    0 0 25px rgba(0,140,255,0.2);
+}
+
+
+.card h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.card h2{
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.7;
+}
+
+
+/* ========================= */
+/* PETUNJUK */
+/* ========================= */
+
+.petunjuk{
+    text-align:left;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+
+.petunjuk p{
+    margin-bottom:10px;
+}
+
+
+/* ========================= */
+/* INPUT */
+/* ========================= */
+
+input{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    outline:none;
+
+    background:#111;
+
+    color:white;
+
+    font-size:16px;
+}
+
+
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+
+button{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    background:
+    linear-gradient(
+        135deg,
+        #007bff,
+        #00bfff
+    );
+
+    color:white;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 20px rgba(0,191,255,0.5);
+}
+
+
+/* ========================= */
+/* ERROR */
+/* ========================= */
+
+#password-error{
+    color:#ff6b6b;
+    margin-top:15px;
+}
+
+
+/* ========================= */
+/* PUZZLE */
+/* ========================= */
+
+#puzzle-board{
+
+    margin-top:25px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:10px;
+}
+
+.box{
+
+    aspect-ratio:1;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    font-size:40px;
+
+    border-radius:15px;
+
+    background:
+    rgba(255,255,255,0.08);
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.box:hover{
+
+    transform:scale(1.05);
+}
+
+.selected{
+
+    outline:
+    3px solid #00bfff;
+}
+
+
+/* ========================= */
+/* POLAROID */
+/* ========================= */
+
+.birthday-container{
+
+    width:100%;
+
+    text-align:center;
+}
+
+.polaroid{
+
+    width:320px;
+
+    max-width:90%;
+
+    margin:auto;
+
+    background:white;
+
+    padding:15px 15px 60px;
+
+    border-radius:10px;
+
+    box-shadow:
+    0 0 40px rgba(255,255,255,0.15);
+
+    transform:
+    rotate(-2deg);
+}
+
+.polaroid img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:5px;
+}
+
+.polaroid-text{
+
+    color:black;
+
+    margin-top:15px;
+
+    font-size:22px;
+
+    font-weight:bold;
+}
+
+
+/* ========================= */
+/* HAPPY BIRTHDAY */
+/* ========================= */
+
+.birthday-message{
+
+    margin-top:40px;
+}
+
+.birthday-message h1{
+
+    font-size:35px;
+
+    margin-bottom:15px;
+}
+
+.birthday-message p{
+
+    font-size:18px;
+
+    opacity:0.9;
+}
+
+
+/* ========================= */
+/* NEXT BUTTON */
+/* ========================= */
+
+#next-btn{
+
+    margin-top:40px;
+
+    display:none;
+}
+
+
+/* ========================= */
+/* SURAT */
+/* ========================= */
+
+.scroll-text{
+
+    margin-top:20px;
+
+    text-align:left;
+
+    line-height:2;
+
+    max-height:60vh;
+
+    overflow-y:auto;
+
+    padding-right:10px;
+}
+
+
+/* ========================= */
+/* SCROLL */
+/* ========================= */
+
+.scroll-text::-webkit-scrollbar{
+    width:6px;
+}
+
+.scroll-text::-webkit-scrollbar-thumb{
+    background:#00bfff;
+    border-radius:10px;
+}
+
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media(max-width:480px){
+
+    .card{
+        padding:25px;
+    }
+
+    .birthday-message h1{
+        font-size:28px;
+    }
+
+    .polaroid-text{
+        font-size:18px;
+    }
+
+    .box{
+        font-size:35px;
+    }
+}
+
+/* ========================= */
+/* FATHER */
+/* ========================= */
+
+.father-photo{
+
+    width:100%;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+    box-shadow:
+    0 0 25px rgba(0,191,255,0.25);
+}
+
+
+/* ========================= */
+/* PASSWORD 2 */
+/* ========================= */
+
+#password2-error{
+
+    margin-top:15px;
+
+    color:#ff7f7f;
+}
+
+.gallery-photo{
+
+    width:100%;
+
+    border-radius:18px;
+
+    margin-bottom:15px;
+
+    box-shadow:
+    0 0 20px rgba(0,191,255,0.2);
+}
+
+
+#relationship-error{
+
+    margin-top:15px;
+
+    color:#ff7f7f;
+}
+
+/* ========================= */
+/* ENDING */
+/* ========================= */
+
+.ending-photo{
+
+    width:100%;
+
+    border-radius:20px;
+
+    margin-top:20px;
+    margin-bottom:20px;
+
+    box-shadow:
+    0 0 25px rgba(255,255,255,0.15);
+}
+
+
+.ending-text{
+
+    text-align:left;
+
+    line-height:2;
+}
+
+
+.ending-card{
+
+    max-width:550px;
+}
+
+.story-text{
+
+    margin: 20px 0 40px;
+
+    line-height: 1.8;
+
+    text-align: justify;
+
+    color: white;
+
+    font-size: 16px;
+
+}
